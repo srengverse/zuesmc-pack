@@ -1,1 +1,0 @@
-# ZUESMC Resource Pack
